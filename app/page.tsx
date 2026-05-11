@@ -35,10 +35,14 @@ export default function TrivanshInnovationsWebsite() {
       {/* Header */}
       <header className="border-b sticky top-0 bg-white/95 backdrop-blur z-50">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          <div>
-            <h1 className="text-2xl font-bold tracking-wide">TRIVANSH</h1>
-            <p className="text-sm text-gray-500">Innovations</p>
-          </div>
+          
+          <div className="flex items-center gap-3">
+  <img
+    src="/logo.jpeg"
+    alt="Trivansh Logo"
+    className="h-14 w-auto"
+  />
+</div>
 
           <nav className="hidden md:flex gap-8 text-sm font-medium">
             <a href="#about" className="hover:text-black">About</a>
