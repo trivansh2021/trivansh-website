@@ -254,16 +254,16 @@ export default function TrivanshInnovationsWebsite() {
           <div className="grid md:grid-cols-3 gap-6 text-left">
             <div className="bg-white p-6 rounded-2xl border shadow-sm">
               <h4 className="font-semibold mb-2">Business Email</h4>
-              <p className="text-gray-600">info@trivansh.com</p>
+              <p className="text-gray-600">trivanshinnovations2021@gmail.com</p>
             </div>
 
             <div className="bg-white p-6 rounded-2xl border shadow-sm">
               <h4 className="font-semibold mb-2">Phone Number</h4>
-              <p className="text-gray-600">+91-XXXXXXXXXX</p>
+              <p className="text-gray-600">+91-9555311472</p>
             </div>
 
             <div className="bg-white p-6 rounded-2xl border shadow-sm">
-              <h4 className="font-semibold mb-2">Business Address</h4>
+              <h4 className="font-semibold mb-2">North Delhi-110033</h4>
               <p className="text-gray-600">India</p>
             </div>
           </div>
@@ -290,3 +290,4 @@ export default function TrivanshInnovationsWebsite() {
     </div>
   );
   }
+  
